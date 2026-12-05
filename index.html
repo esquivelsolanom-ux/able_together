@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0F2C59">
+  <meta name="description" content="Guía comunitaria de accesibilidad y preparación ante emergencias en Costa Rica.">
+  <title>AbleTogether | Accesibilidad y emergencias</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#inicio" aria-label="AbleTogether, inicio">
+        <span class="brand-mark" aria-hidden="true">A<span>+</span></span>
+        <span><strong>AbleTogether</strong><small>Guía de accesibilidad Ley 7600 y emergencias</small></span>
+      </a>
+      <a class="header-emergency" href="#emergencias"><span aria-hidden="true">!</span> Emergencias</a>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="intro" id="inicio" aria-labelledby="intro-title">
+      <div class="intro-copy">
+        <p class="eyebrow">COSTA RICA · COMUNIDAD Y APOYO</p>
+        <h1 id="intro-title">Moverse con confianza, estar preparados.</h1>
+        <p>Encuentra espacios accesibles, comparte lo que sabes y ten a mano una guía para actuar.</p>
+      </div>
+      <div class="intro-badge" aria-hidden="true"><span>♿</span><small>Juntos es<br>más fácil</small></div>
+    </section>
+
+    <section class="section" id="lugares" aria-labelledby="places-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">EXPLORA CERCA DE TI</p><h2 id="places-title">Lugares accesibles</h2></div>
+        <span class="section-icon" aria-hidden="true">⌖</span>
+      </div>
+      <p class="section-lead">Filtra por lo que necesitas. Las valoraciones ayudan a otras personas.</p>
+      <div class="filters" role="group" aria-label="Filtrar lugares por característica">
+        <button class="filter-chip" type="button" data-filter="rampa" aria-pressed="false">♿ Rampa</button>
+        <button class="filter-chip" type="button" data-filter="bano" aria-pressed="false">🚻 Baño adaptado</button>
+        <button class="filter-chip" type="button" data-filter="lesco" aria-pressed="false">🤟 LESCO</button>
+        <button class="filter-clear" type="button" id="clear-filters">Limpiar</button>
+      </div>
+      <p class="filter-status" id="filter-status" aria-live="polite"></p>
+      <div class="place-list" id="place-list"></div>
+      <p class="sample-note">Información y calificaciones de demostración. Confirma las condiciones de acceso directamente con cada lugar antes de visitarlo.</p>
+    </section>
+
+    <section class="section market-section" id="mercadito" aria-labelledby="market-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">APOYO PARA EL DÍA A DÍA</p><h2 id="market-title">Mercadito inclusivo</h2></div>
+        <span class="section-icon" aria-hidden="true">♡</span>
+      </div>
+      <p class="section-lead">Artículos de referencia para consultar por WhatsApp. No se realizan pagos en esta app.</p>
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+
+    <section class="emergency-section" id="emergencias" aria-labelledby="emergency-title">
+      <div class="emergency-heading">
+        <div><p class="eyebrow">GUÍA RÁPIDA · CNE</p><h2 id="emergency-title">¿Qué hacer ante una emergencia?</h2></div>
+        <span class="emergency-icon" aria-hidden="true">!</span>
+      </div>
+      <p class="emergency-intro">Si hay peligro inmediato, llama al 9-1-1. Sigue siempre las indicaciones de las autoridades.</p>
+      <div class="guide-grid">
+        <article class="guide-card">
+          <span class="guide-emoji" aria-hidden="true">〰️</span><h3>Durante un sismo</h3>
+          <ul><li>Agáchate, cúbrete y sujétate; protege cabeza y cuello.</li><li>Si usas silla de ruedas, bloquea las ruedas y cúbrete la cabeza.</li><li>Al terminar, aléjate de objetos que puedan caer y sigue rutas seguras.</li></ul>
+        </article>
+        <article class="guide-card">
+          <span class="guide-emoji" aria-hidden="true">🌧️</span><h3>Ante inundación</h3>
+          <ul><li>Aléjate de ríos crecidos y zonas que se inundan.</li><li>No camines ni conduzcas por agua en movimiento.</li><li>Evacúa a un sitio seguro si las autoridades lo indican.</li></ul>
+        </article>
+      </div>
+      <div class="emergency-actions">
+        <a class="call-button primary-call" href="tel:911"><span aria-hidden="true">☎</span><span>Llamar al <strong>9-1-1</strong></span></a>
+        <a class="call-button secondary-call" href="tel:128"><span aria-hidden="true">☎</span><span>Cruz Roja <strong>128</strong></span></a>
+      </div>
+      <p class="emergency-footnote">El 9-1-1 es el número principal para emergencias en Costa Rica. El 128 conecta con Cruz Roja.</p>
+    </section>
+  </main>
+  <footer><span class="brand-mark small-mark" aria-hidden="true">A<span>+</span></span><p><strong>AbleTogether</strong><br>Una comunidad que se cuida. <span>·</span> Hecho para Costa Rica 🇨🇷</p><a href="#inicio">Volver arriba ↑</a></footer>
+</body>
+</html>
